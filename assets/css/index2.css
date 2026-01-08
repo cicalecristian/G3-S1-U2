@@ -1,0 +1,32 @@
+nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  border-radius: 100px;
+  background-color: #faf6e1;
+  padding: 2.5rem;
+  font-size: larger;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+nav ul a {
+  text-decoration: none;
+  background-color: #f2de85;
+  color: #612406;
+  padding: 1rem;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+}
+
+nav ul li:nth-child(3) {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+#logo {
+  width: 60px;
+  height: 60px;
+  padding-right: 1em;
+}
